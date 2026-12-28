@@ -1,6 +1,6 @@
 name: Build FireVisual
 
-'on':
+on:
 workflow_dispatch:
 push:
 
